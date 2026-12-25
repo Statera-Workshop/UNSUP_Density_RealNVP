@@ -1,0 +1,17 @@
+{
+ "name": "unsb_realnvp",
+ "group": "UNSUP_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, below the independent-pixel reference",
+ "metric": "test NLL (nats / dim, 16 x 16 dequantised)",
+ "value": -1.838,
+ "chance": 0.0891,
+ "first10_loss": -0.93699,
+ "last10_loss": -1.9073,
+ "gpu_h": 0.004,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 07:04",
+ "notes": "RealNVP (Dinh et al. 2017) on flattened pixels: 6 affine coupling layers (alternating checkerboard masks, MLP 512 x 2, tanh-bounded scales), standard Gaussian prior; inputs standardised with the train mean / std (the Jacobian is added back); 4000 steps; seed 777"
+}
